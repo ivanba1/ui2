@@ -1,0 +1,98 @@
+/* ===== ПРИМИТИВЫ ===== */
+:root {
+  --blue-50:  #eff6ff;
+  --blue-100: #dbeafe;
+  --blue-200: #bfdbfe;
+  --blue-500: #3b82f6;
+  --blue-600: #2563eb;
+  --blue-700: #1d4ed8;
+
+  --gray-50:  #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-500: #6b7280;
+  --gray-600: #4b5563;
+  --gray-700: #374151;
+  --gray-800: #1f2937;
+  --gray-900: #111827;
+  --gray-950: #030712;
+
+  --red-50:   #fef2f2;
+  --red-300:  #fca5a5;
+  --red-500:  #ef4444;
+  --red-600:  #dc2626;
+
+  --green-50:  #f0fdf4;
+  --green-300: #86efac;
+  --green-500: #22c55e;
+  --green-600: #16a34a;
+}
+
+/* ===== СЕМАНТИКА: светлая тема (по умолчанию) ===== */
+:root,
+[data-theme="light"] {
+  --color-bg:            var(--gray-50);
+  --color-surface:       #ffffff;
+  --color-surface-hover: var(--gray-100);
+  --color-surface-active: var(--gray-200);
+
+  --color-border:        var(--gray-200);
+  --color-border-strong: var(--gray-300);
+  --color-border-focus:  var(--blue-500);
+
+  --color-text:          var(--gray-900);
+  --color-text-muted:    var(--gray-500);
+  --color-text-inverse:  #ffffff;
+  --color-text-link:     var(--blue-600);
+
+  --color-primary:       var(--blue-600);
+  --color-primary-hover: var(--blue-700);
+  --color-primary-text:  #ffffff;
+
+  --color-danger:        var(--red-600);
+  --color-danger-bg:     var(--red-50);
+  --color-danger-text:   #ffffff;
+
+  --color-success:       var(--green-600);
+  --color-success-bg:    var(--green-50);
+  --color-success-text:  #ffffff;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* ===== СЕМАНТИКА: тёмная тема ===== */
+[data-theme="dark"] {
+  --color-bg:            var(--gray-950);
+  --color-surface:       var(--gray-900);
+  --color-surface-hover: var(--gray-800);
+  --color-surface-active: var(--gray-700);
+
+  --color-border:        var(--gray-800);
+  --color-border-strong: var(--gray-700);
+  --color-border-focus:  var(--blue-500);
+
+  --color-text:          var(--gray-50);
+  --color-text-muted:    var(--gray-400);
+  --color-text-inverse:  var(--gray-900);
+  --color-text-link:     var(--blue-200);
+
+  --color-primary:       var(--blue-500);
+  --color-primary-hover: var(--blue-600);
+  --color-primary-text:  #ffffff;
+
+  --color-danger:        var(--red-500);
+  --color-danger-bg:     #450a0a;
+  --color-danger-text:   #ffffff;
+
+  --color-success:       var(--green-500);
+  --color-success-bg:    #052e16;
+  --color-success-text:  #ffffff;
+
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.6), 0 2px 4px -2px rgb(0 0 0 / 0.6);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.7), 0 4px 6px -4px rgb(0 0 0 / 0.7);
+}
